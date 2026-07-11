@@ -1,0 +1,13 @@
+interface:
+  display_name: "學習"
+  short_description: "自主搜尋可信教材與論文，建立知識地圖並用診斷題深化理解"
+  default_prompt: "Use $learning to research trustworthy materials and teach me a new topic through mental models, debates, active recall, and diagnostic questions."
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "web"
+      description: "搜尋並開啟教材、論文、官方文件與其他可信來源"
+
+policy:
+  allow_implicit_invocation: true
