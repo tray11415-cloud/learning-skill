@@ -1,0 +1,4 @@
+interface:
+  display_name: "專案功能解剖"
+  short_description: "安全摸清陌生專案，產出有證據的完整 PDF 功能報告。"
+  default_prompt: "Use $project-capability-audit to safely map and run this unfamiliar project, then create a PDF capability report."
